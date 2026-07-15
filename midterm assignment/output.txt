@@ -1,0 +1,56 @@
+Line 1:
+Keyword : void
+Identifier : m1
+Punctuation : (
+Keyword : string
+Identifier : apple
+Punctuation : )
+Punctuation : ;
+
+Line 2:
+Keyword : int
+Keyword : main
+Punctuation : (
+Punctuation : )
+Punctuation : {
+
+Line 3:
+Keyword : float
+Identifier : y
+Punctuation : ;
+
+Line 4:
+Keyword : int
+Identifier : x
+Punctuation : ;
+
+Line 5:
+Keyword : cout
+Operator : <<
+Punctuation : "
+Identifier : hello
+Punctuation : "
+Punctuation : ;
+
+Line 6:
+Identifier : x
+Operator : =
+Numeric Constant : 5
+Punctuation : ;
+
+Line 7:
+Identifier : y
+Operator : =
+Lexical Error : 2.5
+Punctuation : ;
+
+Line 8:
+Keyword : return
+Identifier : x
+Operator : +
+Identifier : y
+Punctuation : ;
+
+Line 9:
+Punctuation : }
+
